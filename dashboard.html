@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="soft-light">
+<html lang="en" data-theme="classic-dark">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -52,63 +52,7 @@
      --accent-2    second color (chart comparison line, highlights)
      --*-soft      pale versions of the accents (bubbles, chips)
    ===================================================================== */
-:root, [data-theme="soft-light"] {
-  color-scheme: light;
-  --bg: #e3e2e6; --surface: #ffffff; --card: #ffffff; --soft: #f4f4f7; --border: #ebebf0;
-  --text: #17171f; --muted: #767684;
-  --accent: #3b7bd6; --accent-soft: #e5eefb; --accent-2: #ec9a4d; --accent-2-soft: #fdeedd;
-  --on-accent: #ffffff; --success: #2f9e73; --danger: #e0454b; --warning: #c27a1f;
-  --mark: #fff0a8; --tip-bg: #15151c; --tip-text: #ffffff;
-}
-[data-theme="espresso"] {
-  color-scheme: dark;
-  --bg: #100a07; --surface: #1d1410; --card: #241913; --soft: #2d2019; --border: #3a2a20;
-  --text: #f3e6d6; --muted: #bba590;
-  --accent: #dba26a; --accent-soft: #3e2c1e; --accent-2: #e07a5f; --accent-2-soft: #43251d;
-  --on-accent: #1c130f; --success: #a9d68f; --danger: #f08f80; --warning: #f2c777;
-  --mark: #7a5230; --tip-bg: #f3e6d6; --tip-text: #1d1410;
-}
-[data-theme="latte"] {
-  color-scheme: light;
-  --bg: #e6d9c9; --surface: #fffaf4; --card: #fffaf4; --soft: #f5ebdf; --border: #ecdccb;
-  --text: #3a291e; --muted: #7d6754;
-  --accent: #8a5a3b; --accent-soft: #f1e2d2; --accent-2: #c9884f; --accent-2-soft: #f8e7d3;
-  --on-accent: #ffffff; --success: #4f7d36; --danger: #b4402f; --warning: #9a6a10;
-  --mark: #f1d3a8; --tip-bg: #3a291e; --tip-text: #fffaf4;
-}
-[data-theme="blush"] {
-  color-scheme: light;
-  --bg: #f4dde4; --surface: #ffffff; --card: #ffffff; --soft: #fdf1f4; --border: #f5dbe3;
-  --text: #3d2430; --muted: #876270;
-  --accent: #c03d6c; --accent-soft: #fbe3eb; --accent-2: #e39a55; --accent-2-soft: #fdeedd;
-  --on-accent: #ffffff; --success: #3f7a43; --danger: #b3261e; --warning: #9a6200;
-  --mark: #ffd0de; --tip-bg: #3d2430; --tip-text: #ffffff;
-}
-[data-theme="rosewood"] {
-  color-scheme: dark;
-  --bg: #150910; --surface: #25121d; --card: #2c1623; --soft: #361b2b; --border: #47263a;
-  --text: #f9e4ed; --muted: #c99fb2;
-  --accent: #f293b4; --accent-soft: #4a2236; --accent-2: #f2c48d; --accent-2-soft: #45301f;
-  --on-accent: #21101a; --success: #a9d68f; --danger: #ff9a8a; --warning: #f2c777;
-  --mark: #7d3558; --tip-bg: #f9e4ed; --tip-text: #25121d;
-}
-[data-theme="mocharose"] {
-  color-scheme: light;
-  --bg: #e2d0c7; --surface: #fbf5f1; --card: #fbf5f1; --soft: #f3e6e0; --border: #ead8d0;
-  --text: #3e2a26; --muted: #7d625b;
-  --accent: #9a545b; --accent-soft: #f2dcdc; --accent-2: #b5835a; --accent-2-soft: #f1e2d3;
-  --on-accent: #ffffff; --success: #4a7a3a; --danger: #a8352b; --warning: #8f630e;
-  --mark: #f0c9c4; --tip-bg: #3e2a26; --tip-text: #fbf5f1;
-}
-[data-theme="classic-light"] {
-  color-scheme: light;
-  --bg: #eceef2; --surface: #ffffff; --card: #ffffff; --soft: #f3f5f8; --border: #e5e8ec;
-  --text: #1f2328; --muted: #5d6570;
-  --accent: #2f6fde; --accent-soft: #e3ecfb; --accent-2: #e8832f; --accent-2-soft: #fdecdc;
-  --on-accent: #ffffff; --success: #2e7d32; --danger: #c62828; --warning: #8d6200;
-  --mark: #fff0a8; --tip-bg: #1f2328; --tip-text: #ffffff;
-}
-[data-theme="classic-dark"] {
+:root, [data-theme="classic-dark"] {
   color-scheme: dark;
   --bg: #0b0d10; --surface: #16191e; --card: #1b1f25; --soft: #22272e; --border: #2e343c;
   --text: #e8eaed; --muted: #9aa1ab;
@@ -116,6 +60,57 @@
   --on-accent: #0f1115; --success: #9ccc65; --danger: #ff8a80; --warning: #ffd54f;
   --mark: #5b4a12; --tip-bg: #e8eaed; --tip-text: #16191e;
 }
+[data-theme="pop"] {
+  /* Bright palette: Azure, Lavender, Jonquil, Mint, Melon, Dune */
+  color-scheme: light;
+  --bg: #f0e0e1; --surface: #ffffff; --card: #ffffff; --soft: #f8eff0; --border: #eedfe1;
+  --text: #0b0b0c; --muted: #6a6064;
+  --accent: #067ff2; --accent-soft: #dcecfd; --accent-2: #ff8f73; --accent-2-soft: #ffe7e0;
+  --on-accent: #ffffff; --success: #08a477; --danger: #e5484d; --warning: #9a7a00;
+  --mark: #f6cd1b; --tip-bg: #0b0b0c; --tip-text: #ffffff;
+}
+[data-theme="pop-dark"] {
+  color-scheme: dark;
+  --bg: #050505; --surface: #0f0f10; --card: #171718; --soft: #202022; --border: #2b2b2e;
+  --text: #f6f6f6; --muted: #a8a3a6;
+  --accent: #2b93ff; --accent-soft: #0c2b4f; --accent-2: #feb7f3; --accent-2-soft: #3f2540;
+  --on-accent: #ffffff; --success: #1fd19a; --danger: #ffa78f; --warning: #f6cd1b;
+  --mark: #5c4c08; --tip-bg: #f6f6f6; --tip-text: #0f0f10;
+}
+[data-theme="dracula"] {
+  color-scheme: dark;
+  --bg: #191a21; --surface: #282a36; --card: #2e303e; --soft: #363849; --border: #44475a;
+  --text: #f8f8f2; --muted: #9aa5ce;
+  --accent: #bd93f9; --accent-soft: #3d3558; --accent-2: #ff79c6; --accent-2-soft: #4b2c45;
+  --on-accent: #1e1f29; --success: #50fa7b; --danger: #ff5555; --warning: #f1fa8c;
+  --mark: #6272a4; --tip-bg: #f8f8f2; --tip-text: #282a36;
+}
+[data-theme="mauve-night"] {
+  /* Navy dashboard with a mauve sidebar */
+  color-scheme: dark;
+  --bg: #070a12; --surface: #0f1422; --card: #161d30; --soft: #1e263b; --border: #262f47;
+  --text: #eceef4; --muted: #8e97ad;
+  --accent: #c58a8d; --accent-soft: #3a2a33; --accent-2: #2ec4a0; --accent-2-soft: #113a33;
+  --on-accent: #1a0f12; --success: #2ec4a0; --danger: #ff7a7a; --warning: #f5b748;
+  --mark: #5b3b40; --tip-bg: #eceef4; --tip-text: #0f1422;
+}
+[data-theme="mauve-day"] {
+  color-scheme: light;
+  --bg: #e6e3ea; --surface: #f6f6f9; --card: #ffffff; --soft: #f0eef3; --border: #e5e1e8;
+  --text: #1c2132; --muted: #6c7184;
+  --accent: #8b5d60; --accent-soft: #f2e5e6; --accent-2: #1aa883; --accent-2-soft: #dbf4ed;
+  --on-accent: #ffffff; --success: #1a9a6c; --danger: #d64545; --warning: #a8701a;
+  --mark: #f3dcdd; --tip-bg: #1c2132; --tip-text: #ffffff;
+}
+/* Mauve themes: the sidebar is its own mauve panel, like the inspiration */
+[data-theme^="mauve"] .sidebar {
+  --text: #ffffff; --muted: #f1dfe0; --soft: rgba(255,255,255,.14); --accent-soft: rgba(255,255,255,.18); --accent: #ffffff; --surface: #9a6a6d;
+  background: #8b5d60; color: var(--text); border-right: none; border-radius: 30px 0 0 30px;
+}
+[data-theme^="mauve"] .sidebar .nav-item.active { background: #151b2c; color: #ffffff; }
+[data-theme^="mauve"] .sidebar select { background: rgba(255,255,255,.14); color: #ffffff; }
+[data-theme^="mauve"] .sidebar select option { color: #1c2132; }
+[data-theme^="mauve"] .sidebar .backup-card .warn { color: #ffe08a; }
 
 /* =====================================================================
    BASE
@@ -366,6 +361,21 @@ ul.plain { list-style: none; margin: 0; padding: 0; display: grid; gap: .35rem; 
 .sticky-head { display: flex; gap: .1rem; align-items: center; }
 .sticky-head input { flex: 1; font-weight: 700; background: transparent; }
 .sticky textarea { background: var(--surface); min-height: 7rem; }
+
+
+/* Rich text notes (daily notes + sticky notes) */
+.rt { display: grid; gap: .3rem; }
+.rt-toolbar { display: flex; flex-wrap: wrap; gap: .15rem; }
+.rt-btn { font: inherit; font-size: .8rem; min-width: 1.9rem; height: 1.8rem; padding: 0 .4rem; border: none; border-radius: 8px; background: transparent; color: var(--muted); cursor: pointer; }
+.rt-btn:hover { background: var(--soft); color: var(--text); }
+.rt-editor { background: var(--soft); border: 1px solid transparent; border-radius: 12px; padding: .5rem .7rem; overflow-wrap: anywhere; overflow-y: auto; max-height: 32rem; resize: vertical; }
+.rt-editor:focus { border-color: var(--accent); outline: none; background: var(--surface); }
+.rt-editor:empty::before { content: attr(data-placeholder); color: var(--muted); }
+.rt-editor ul, .rt-editor ol { margin: .2rem 0; padding-left: 1.4rem; }
+.rt-editor img { max-width: 100%; height: auto; border-radius: 8px; display: block; margin: .3rem 0; }
+.rt-editor a { color: var(--accent); }
+.sticky .rt-editor { background: var(--surface); }
+.aside-focus { margin: 0; }
 
 /* Links */
 .link-grid { display: flex; flex-wrap: wrap; gap: .45rem; }
@@ -659,8 +669,7 @@ dialog.small-dlg { width: min(420px, 92vw); }
 
       <section class="card" data-panel="notes" aria-labelledby="h-notes">
         <div class="card-head"><h2 id="h-notes"><span class="ico" data-icon="pencil"></span>Daily Notes</h2><span class="card-sub" id="notesSub"></span></div>
-        <label class="visually-hidden" for="dailyNotes">Notes for this day</label>
-        <textarea id="dailyNotes" placeholder="Decisions, things you learned, questions for your 1:1..." style="min-height:9rem"></textarea>
+        <div id="dailyNotesEditor"></div>
       </section>
 
       <section class="card" data-panel="quote" aria-labelledby="h-quote">
@@ -695,17 +704,6 @@ dialog.small-dlg { width: min(420px, 92vw); }
         <div id="countdownsBody"></div>
       </section>
 
-      <section class="card" data-panel="focus" aria-labelledby="h-focus">
-        <div class="card-head"><h2 id="h-focus"><span class="ico" data-icon="target"></span>Focus Timer</h2><span class="card-sub" id="focusCount"></span></div>
-        <div class="focus-mode" id="focusMode">Focus</div>
-        <div class="focus-time" id="focusTime">25:00</div>
-        <div class="row" style="justify-content:center">
-          <button class="btn primary" id="focusStartBtn" type="button">Start</button>
-          <button class="btn" id="focusResetBtn" type="button">Reset</button>
-          <button class="btn" id="focusSwitchBtn" type="button">Switch to break</button>
-        </div>
-        <div style="text-align:center"><button class="btn-link" id="focusNotifyBtn" type="button" hidden>Enable desktop notifications</button></div>
-      </section>
 
       <section class="card" data-panel="snippets" aria-labelledby="h-snippets">
         <div class="card-head"><h2 id="h-snippets"><span class="ico" data-icon="copy"></span>Snippets</h2><button class="btn-link" id="editSnippetsBtn" type="button">Edit</button></div>
@@ -722,6 +720,18 @@ dialog.small-dlg { width: min(420px, 92vw); }
   <!-- ============================ RIGHT COLUMN ============================ -->
   <aside class="aside" aria-label="Time clock and meetings">
     <section class="clock-card" data-panel="clock" aria-label="Time clock" id="clockBody"></section>
+
+    <section class="card aside-focus" data-panel="focus" aria-labelledby="h-focus">
+      <div class="card-head"><h2 id="h-focus"><span class="ico" data-icon="target"></span>Focus Timer</h2><span class="card-sub" id="focusCount"></span></div>
+      <div class="focus-mode" id="focusMode">Focus</div>
+      <div class="focus-time" id="focusTime">25:00</div>
+      <div class="row" style="justify-content:center">
+        <button class="btn primary" id="focusStartBtn" type="button">Start</button>
+        <button class="btn" id="focusResetBtn" type="button">Reset</button>
+        <button class="btn" id="focusSwitchBtn" type="button">Switch to break</button>
+      </div>
+      <div style="text-align:center"><button class="btn-link" id="focusNotifyBtn" type="button" hidden>Enable desktop notifications</button></div>
+    </section>
 
     <section data-panel="meetings" aria-labelledby="h-meetings" style="display:grid;gap:22px">
       <h2 class="divider-label" id="h-meetings">Meetings</h2>
@@ -1165,14 +1175,12 @@ const SCHEMA_VERSION = 1;
 const BASE_TITLE = 'My Dashboard';
 
 const THEMES = [
-  { id: 'soft-light',    name: 'Soft Light' },
-  { id: 'espresso',      name: 'Espresso (dark brown)' },
-  { id: 'latte',         name: 'Latte (light brown)' },
-  { id: 'blush',         name: 'Blush (light pink)' },
-  { id: 'rosewood',      name: 'Rosewood (dark pink)' },
-  { id: 'mocharose',     name: 'Mocha Rose (brown + pink)' },
-  { id: 'classic-light', name: 'Classic Light' },
-  { id: 'classic-dark',  name: 'Classic Dark' }
+  { id: 'classic-dark', name: 'Classic Dark' },
+  { id: 'pop',          name: 'Pop (bright)' },
+  { id: 'pop-dark',     name: 'Pop Dark' },
+  { id: 'dracula',      name: 'Dracula' },
+  { id: 'mauve-night',  name: 'Mauve Night' },
+  { id: 'mauve-day',    name: 'Mauve Day' }
 ];
 
 const PANELS = [
@@ -1425,7 +1433,7 @@ function defaultState() {
     schemaVersion: SCHEMA_VERSION,
     settings: {
       name: '',
-      theme: 'soft-light',
+      theme: 'classic-dark',
       targetHours: 8,
       breaksPaid: false,
       gitlabBaseUrl: '',
@@ -1504,6 +1512,7 @@ function saveNow() {
   try {
     localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
     $('#saveBanner').hidden = true;
+    scheduleAutoBackup();
   } catch (e) {
     console.error('Save failed', e);
     showSaveError("Your latest changes couldn't be saved (browser storage may be full or blocked). Export a backup now so nothing is lost.");
@@ -1573,18 +1582,35 @@ function updateHeaderClock() {
 }
 
 function applyTheme() {
-  const id = THEMES.some(t => t.id === state.settings.theme) ? state.settings.theme : 'soft-light';
+  const id = THEMES.some(t => t.id === state.settings.theme) ? state.settings.theme : 'classic-dark';
   document.documentElement.dataset.theme = id;
   $('#themeSelect').value = id;
 }
 
 function renderBackupStatus() {
   const el = $('#backupText');
+  const btn = $('#exportBtn');
   const last = state.settings.lastBackup;
-  if (!last) { el.textContent = 'No backup yet'; el.className = 'small warn'; return; }
-  const days = daysBetween(dateKey(new Date(last)), today);
-  el.textContent = days <= 0 ? 'Last backup: today' : `Last backup: ${days} day${days === 1 ? '' : 's'} ago`;
-  el.className = 'small ' + (days > 7 ? 'warn' : 'muted');
+  let when = 'No backup yet', cls = 'warn';
+  if (last) {
+    const days = daysBetween(dateKey(new Date(last)), today);
+    when = days <= 0 ? 'Last backup: today' : `Last backup: ${days} day${days === 1 ? '' : 's'} ago`;
+    cls = days > 7 ? 'warn' : 'muted';
+  }
+  if (typeof backupHandle !== 'undefined' && backupHandle) {
+    if (backupAllowed) {
+      fill(el, when, h('br'), `Auto-saving to ${backupHandle.name}`);
+      btn.textContent = 'Save now';
+    } else {
+      fill(el, when, h('br'), 'Auto-save paused. Click Resume.');
+      btn.textContent = 'Resume auto-save';
+      cls = 'warn';
+    }
+  } else {
+    fill(el, when);
+    btn.textContent = canPickFile ? 'Set up backup file' : 'Export';
+  }
+  el.className = 'small ' + cls;
 }
 
 function applyPanelVisibility() {
@@ -2074,9 +2100,18 @@ function describeRule(m) {
    ===================================================================== */
 function findTodo(id) { return getDay(viewDate, true).todos.find(t => t.id === id); }
 function afterTodoChange() { save(); renderTodos(); renderStats(); }
+/** Unfinished objectives first, finished (or moved-forward) ones at the bottom. Keeps the order within each group. */
+function sinkDone(todos) {
+  const open = todos.filter(t => !t.done && !t.carried), closed = todos.filter(t => t.done || t.carried);
+  const sorted = [...open, ...closed];
+  const changed = sorted.some((t, i) => t !== todos[i]);
+  if (changed) todos.splice(0, todos.length, ...sorted);
+  return changed;
+}
 
 function renderTodos() {
   const d = getDay(viewDate);
+  if (sinkDone(d.todos) && state.days[viewDate]) save();
   const done = d.todos.filter(t => t.done).length;
   $('#todoSub').textContent = `Done ${d.todos.length ? Math.round((done / d.todos.length) * 100) : 0}%`;
   const box = $('#todoList');
@@ -2227,7 +2262,7 @@ function strideFor(len, start) { let s = start; while (gcd(s, len) !== 1) s++; r
 function renderNotesQuoteVerse() {
   const d = getDay(viewDate);
   $('#notesSub').textContent = isToday() ? 'Today' : fmtDateShort(viewDate);
-  $('#dailyNotes').value = d.notes || '';
+  renderNotesEditor();
 
   const n = dayNumber(viewDate);
   const q = QUOTES[((n % QUOTES.length) + QUOTES.length) % QUOTES.length];
@@ -2265,7 +2300,11 @@ function renderSticky() {
             save(); renderSticky();
           }
         }, icon('x'))),
-      h('textarea', { 'aria-label': 'Note text', placeholder: 'Write anything…', value: n.body || '', oninput: e => { n.body = e.target.value; save(); } })))));
+      richEditor({
+        html: n.bodyHtml != null ? n.bodyHtml : plainToHtml(n.body),
+        placeholder: 'Write anything…', minHeight: '7rem', label: 'Note text',
+        onChange: (html, text) => { if (n.bodyHtml === html) return; n.bodyHtml = html; n.body = text; save(); }
+      })))));
 }
 
 /* =====================================================================
@@ -2591,12 +2630,12 @@ function openHistory() {
 function renderHistory() {
   const [y, m] = calMonth.split('-').map(Number);
   const first = new Date(y, m - 1, 1);
-  const lead = (first.getDay() + 6) % 7; // Monday-first calendar
+  const lead = first.getDay(); // Sunday-first calendar
   const dim = new Date(y, m, 0).getDate();
   const shiftMonth = delta => { const d = new Date(y, m - 1 + delta, 1); calMonth = `${d.getFullYear()}-${pad(d.getMonth() + 1)}`; renderHistory(); };
   const go = k => { setViewDate(k); $('#historyDialog').close(); window.scrollTo({ top: 0, behavior: 'smooth' }); };
 
-  const cells = ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'].map(d => h('div', { class: 'dow' }, d));
+  const cells = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'].map(d => h('div', { class: 'dow' }, d));
   for (let i = 0; i < lead; i++) cells.push(h('div'));
   for (let day = 1; day <= dim; day++) {
     const k = `${calMonth}-${pad(day)}`;
@@ -2959,25 +2998,6 @@ function renderMeetingPreview() {
     : h('p', { class: 'empty' }, `No meetings on ${fmtDateLong(k)}.`));
 }
 
-function exportData() {
-  state.settings.lastBackup = new Date().toISOString();
-  saveNow();
-  try {
-    const blob = new Blob([JSON.stringify(state, null, 2)], { type: 'application/json' });
-    const url = URL.createObjectURL(blob);
-    const a = h('a', { href: url, download: `dashboard-backup-${today}.json` });
-    document.body.append(a);
-    a.click();
-    a.remove();
-    setTimeout(() => URL.revokeObjectURL(url), 2000);
-    renderBackupStatus();
-    toast('Backup downloaded ✓');
-  } catch (e) {
-    console.error(e);
-    toast('Export failed. See console for details.');
-  }
-}
-
 function importData(file) {
   const reader = new FileReader();
   reader.onload = async () => {
@@ -2990,6 +3010,12 @@ function importData(file) {
     const n = Object.keys(data.days || {}).length;
     const when = data.settings.lastBackup ? ` (exported ${new Date(data.settings.lastBackup).toLocaleString()})` : '';
     if (!(await askConfirm(`Replace ALL current dashboard data with this backup${when}? It contains ${n} day(s) of history. Tip: export your current data first if you might want it back.`, 'Replace my data'))) return;
+    if (data.images && typeof data.images === 'object') {
+      for (const [id, url] of Object.entries(data.images)) {
+        try { await idbPut('images', id, await (await fetch(url)).blob()); } catch (e) { console.error('Image restore failed', id, e); }
+      }
+      delete data.images;
+    }
     state = migrate(data);
     saveNow();
     renderAll();
@@ -2997,6 +3023,374 @@ function importData(file) {
     toast('Backup imported ✓');
   };
   reader.readAsText(file);
+}
+
+/* =====================================================================
+   23b. RICH TEXT NOTES, PASTED IMAGES, AND AUTO-BACKUP FILE
+   - Daily notes and sticky notes keep two copies of their text:
+       notesHtml / bodyHtml : the formatted version shown in the editor
+       notes / body         : plain text, used by search, reports and "is this day empty"
+   - Pasted images live in the browser's IndexedDB (much roomier than
+     localStorage). Notes only store a reference: <img data-img="id">.
+   - Export can remember one backup file and quietly overwrite it after changes.
+   ===================================================================== */
+const IDB_NAME = 'workDashboard.files';
+
+function idbOpen() {
+  if (!window.indexedDB) return Promise.reject(new Error('IndexedDB not available'));
+  if (!idbOpen.p) {
+    idbOpen.p = new Promise((resolve, reject) => {
+      const req = indexedDB.open(IDB_NAME, 1);
+      req.onupgradeneeded = () => {
+        const db = req.result;
+        if (!db.objectStoreNames.contains('images')) db.createObjectStore('images');
+        if (!db.objectStoreNames.contains('handles')) db.createObjectStore('handles');
+      };
+      req.onsuccess = () => resolve(req.result);
+      req.onerror = () => { idbOpen.p = null; reject(req.error); };
+    });
+  }
+  return idbOpen.p;
+}
+async function idbReq(store, mode, fn) {
+  const db = await idbOpen();
+  return new Promise((resolve, reject) => {
+    const tx = db.transaction(store, mode);
+    const req = fn(tx.objectStore(store));
+    tx.oncomplete = () => resolve(req && req.result);
+    tx.onerror = () => reject(tx.error);
+  });
+}
+const idbGet = (store, key) => idbReq(store, 'readonly', s => s.get(key));
+const idbPut = (store, key, val) => idbReq(store, 'readwrite', s => s.put(val, key));
+const idbDel = (store, key) => idbReq(store, 'readwrite', s => s.delete(key));
+async function idbAllImages() {
+  const db = await idbOpen();
+  return new Promise((resolve, reject) => {
+    const out = {};
+    const tx = db.transaction('images', 'readonly');
+    const req = tx.objectStore('images').openCursor();
+    req.onsuccess = () => { const c = req.result; if (c) { out[c.key] = c.value; c.continue(); } };
+    tx.oncomplete = () => resolve(out);
+    tx.onerror = () => reject(tx.error);
+  });
+}
+
+/* ---------- text <-> html ---------- */
+function escapeHtml(s) {
+  return String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+}
+function plainToHtml(text) { return escapeHtml(text || '').replace(/\n/g, '<br>'); }
+
+/** Plain text version of formatted notes (images show as [image]). */
+function htmlToText(html) {
+  const doc = new DOMParser().parseFromString(`<div>${html || ''}</div>`, 'text/html');
+  const out = [];
+  const walk = node => {
+    for (const n of node.childNodes) {
+      if (n.nodeType === 3) { out.push(n.nodeValue); continue; }
+      if (n.nodeType !== 1) continue;
+      const tag = n.tagName;
+      if (tag === 'BR') { out.push('\n'); continue; }
+      if (tag === 'IMG') { out.push('[image]'); continue; }
+      const block = ['DIV', 'P', 'LI', 'UL', 'OL', 'H1', 'H2', 'H3', 'BLOCKQUOTE'].includes(tag);
+      if (block && out.length && !String(out[out.length - 1]).endsWith('\n')) out.push('\n');
+      if (tag === 'LI') out.push('• ');
+      walk(n);
+      if (block && !String(out[out.length - 1] || '').endsWith('\n')) out.push('\n');
+    }
+  };
+  walk(doc.body.firstChild);
+  return out.join('').replace(/\n{3,}/g, '\n\n').trim();
+}
+
+/** Keep only simple, safe formatting from pasted or stored HTML. */
+const RT_ALLOWED = new Set(['B', 'STRONG', 'I', 'EM', 'U', 'S', 'STRIKE', 'UL', 'OL', 'LI', 'BR', 'P', 'DIV', 'A', 'IMG', 'H1', 'H2', 'H3', 'BLOCKQUOTE', 'CODE', 'PRE', 'SPAN']);
+function sanitizeHtml(html) {
+  const doc = new DOMParser().parseFromString(`<div>${html || ''}</div>`, 'text/html');
+  const clean = node => {
+    for (const n of [...node.childNodes]) {
+      if (n.nodeType === 3) continue;
+      if (n.nodeType !== 1) { n.remove(); continue; }
+      if (['SCRIPT', 'STYLE', 'IFRAME', 'OBJECT', 'EMBED', 'META', 'LINK', 'TITLE', 'svg'].includes(n.tagName)) { n.remove(); continue; }
+      clean(n);
+      if (!RT_ALLOWED.has(n.tagName)) { n.replaceWith(...n.childNodes); continue; }
+      const keep = {};
+      if (n.tagName === 'A') {
+        const href = n.getAttribute('href') || '';
+        if (/^(https?:|mailto:)/i.test(href)) keep.href = href;
+      }
+      if (n.tagName === 'IMG') {
+        const id = n.getAttribute('data-img');
+        if (!id) { n.remove(); continue; } // only our own stored images
+        keep['data-img'] = id;
+      }
+      for (const a of [...n.attributes]) n.removeAttribute(a.name);
+      for (const [k, v] of Object.entries(keep)) n.setAttribute(k, v);
+      if (n.tagName === 'A') { n.setAttribute('target', '_blank'); n.setAttribute('rel', 'noopener'); }
+    }
+  };
+  clean(doc.body.firstChild);
+  return doc.body.firstChild.innerHTML;
+}
+
+/* ---------- images ---------- */
+const imageUrls = new Map(); // image id -> object URL (only for this page visit)
+
+async function imageUrl(id) {
+  if (imageUrls.has(id)) return imageUrls.get(id);
+  try {
+    const blob = await idbGet('images', id);
+    if (!blob) return null;
+    const url = URL.createObjectURL(blob);
+    imageUrls.set(id, url);
+    return url;
+  } catch (e) { return null; }
+}
+
+/** Show the stored pictures inside an element (they are saved as references only). */
+async function hydrateImages(root) {
+  for (const img of root.querySelectorAll('img[data-img]')) {
+    if (img.getAttribute('src')) continue;
+    const url = await imageUrl(img.dataset.img);
+    if (url) img.src = url; else img.alt = '(image missing)';
+  }
+}
+
+/** Big screenshots are shrunk to 1600px wide so storage doesn't balloon. */
+async function shrinkImage(file) {
+  try {
+    const bmp = await createImageBitmap(file);
+    const max = 1600;
+    if (bmp.width <= max) return file;
+    const scale = max / bmp.width;
+    const c = document.createElement('canvas');
+    c.width = max; c.height = Math.round(bmp.height * scale);
+    c.getContext('2d').drawImage(bmp, 0, 0, c.width, c.height);
+    return await new Promise(res => c.toBlob(b => res(b || file), 'image/png'));
+  } catch (e) { return file; }
+}
+
+async function storeImage(file) {
+  const blob = await shrinkImage(file);
+  const id = 'img-' + uid();
+  await idbPut('images', id, blob);
+  imageUrls.set(id, URL.createObjectURL(blob));
+  return id;
+}
+
+/* ---------- the editor ---------- */
+/**
+ * A small formatted-text box. onChange(html, text) runs as you type.
+ * Toolbar: bold, italic, underline, bullets, numbers, link, image, clear formatting.
+ * Paste a screenshot straight in with Ctrl+V.
+ */
+function richEditor({ html, placeholder, minHeight = '9rem', onChange, label }) {
+  const area = h('div', {
+    class: 'rt-editor', contenteditable: 'true', role: 'textbox', 'aria-multiline': 'true',
+    'aria-label': label || 'Notes', 'data-placeholder': placeholder || '', style: `min-height:${minHeight}`
+  });
+  area.innerHTML = sanitizeHtml(html || '');
+  hydrateImages(area);
+
+  const emit = () => {
+    const copy = area.cloneNode(true);
+    copy.querySelectorAll('img').forEach(i => i.removeAttribute('src')); // never store temporary picture addresses
+    const clean = sanitizeHtml(copy.innerHTML);
+    onChange(clean, htmlToText(clean));
+  };
+  let t = null;
+  const changed = () => { clearTimeout(t); t = setTimeout(emit, 250); };
+  area.addEventListener('input', changed);
+  area.addEventListener('blur', () => { clearTimeout(t); emit(); });
+
+  const insertImages = async files => {
+    for (const f of files) {
+      if (!f.type.startsWith('image/')) continue;
+      try {
+        const id = await storeImage(f);
+        area.focus();
+        document.execCommand('insertHTML', false, `<img data-img="${id}" src="${imageUrls.get(id)}"><br>`);
+      } catch (e) { console.error(e); toast("Couldn't save that image."); }
+    }
+    changed();
+  };
+
+  area.addEventListener('paste', e => {
+    const cd = e.clipboardData;
+    if (!cd) return;
+    const files = [...cd.files].filter(f => f.type.startsWith('image/'));
+    if (files.length) { e.preventDefault(); insertImages(files); return; }
+    const pastedHtml = cd.getData('text/html');
+    if (pastedHtml) {
+      e.preventDefault();
+      document.execCommand('insertHTML', false, sanitizeHtml(pastedHtml));
+      changed();
+    }
+  });
+  area.addEventListener('drop', e => {
+    const files = [...(e.dataTransfer?.files || [])].filter(f => f.type.startsWith('image/'));
+    if (files.length) { e.preventDefault(); insertImages(files); }
+  });
+  area.addEventListener('keydown', e => {
+    if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === 'k') { e.preventDefault(); addLink(); }
+  });
+  area.addEventListener('click', e => {
+    const a = e.target.closest('a');
+    if (a && (e.ctrlKey || e.metaKey)) window.open(a.href, '_blank', 'noopener');
+  });
+
+  const cmd = (name, arg) => { area.focus(); document.execCommand(name, false, arg); changed(); };
+  function addLink() {
+    const url = prompt('Link address (https://...)');
+    if (!url) return;
+    if (!/^(https?:|mailto:)/i.test(url)) { toast('Links must start with https:// or mailto:'); return; }
+    cmd('createLink', url);
+  }
+  const fileInput = h('input', { type: 'file', accept: 'image/*', hidden: true, onchange: e => { insertImages([...e.target.files]); e.target.value = ''; } });
+  const b = (text, title, fn, style) => h('button', {
+    type: 'button', class: 'rt-btn', title, 'aria-label': title, style,
+    onmousedown: e => e.preventDefault(), // keep the text selection
+    onclick: fn
+  }, text);
+
+  const bar = h('div', { class: 'rt-toolbar', role: 'toolbar', 'aria-label': 'Formatting' },
+    b('B', 'Bold (Ctrl+B)', () => cmd('bold'), 'font-weight:800'),
+    b('I', 'Italic (Ctrl+I)', () => cmd('italic'), 'font-style:italic'),
+    b('U', 'Underline (Ctrl+U)', () => cmd('underline'), 'text-decoration:underline'),
+    b('•', 'Bulleted list', () => cmd('insertUnorderedList')),
+    b('1.', 'Numbered list', () => cmd('insertOrderedList')),
+    b('🔗', 'Add link (Ctrl+K)', addLink),
+    b('🖼', 'Add image (or paste a screenshot)', () => fileInput.click()),
+    b('⌫', 'Clear formatting', () => cmd('removeFormat')),
+    fileInput);
+
+  return h('div', { class: 'rt' }, bar, area);
+}
+
+/* ---------- daily notes ---------- */
+let notesEditorDate = null;
+function renderNotesEditor() {
+  const box = $('#dailyNotesEditor');
+  const active = box.querySelector('.rt-editor');
+  if (notesEditorDate === viewDate && active && active === document.activeElement) return; // don't interrupt typing
+  notesEditorDate = viewDate;
+  const k = viewDate;
+  const d = getDay(k);
+  fill(box, richEditor({
+    html: d.notesHtml != null ? d.notesHtml : plainToHtml(d.notes),
+    placeholder: 'Decisions, things you learned, questions for your 1:1...',
+    label: 'Notes for this day',
+    onChange: (html, text) => {
+      const day = getDay(k, true);
+      if (day.notesHtml === html) return;
+      day.notesHtml = html;
+      day.notes = text;
+      save();
+    }
+  }));
+}
+
+/* ---------- auto-backup to one file ---------- */
+const canPickFile = typeof window.showSaveFilePicker === 'function';
+let backupHandle = null;     // the chosen backup file (remembered between visits)
+let backupAllowed = false;   // Chrome asks permission again each visit
+let autoBackupTimer = null;
+
+async function loadBackupHandle() {
+  if (!canPickFile) return;
+  try {
+    backupHandle = (await idbGet('handles', 'backup')) || null;
+    if (backupHandle) backupAllowed = (await backupHandle.queryPermission({ mode: 'readwrite' })) === 'granted';
+  } catch (e) { backupHandle = null; }
+  renderBackupStatus();
+}
+
+async function backupJson() {
+  const data = JSON.parse(JSON.stringify(state));
+  try {
+    const blobs = await idbAllImages();
+    const images = {};
+    for (const [id, blob] of Object.entries(blobs)) {
+      images[id] = await new Promise(res => { const r = new FileReader(); r.onload = () => res(r.result); r.readAsDataURL(blob); });
+    }
+    if (Object.keys(images).length) data.images = images;
+  } catch (e) { /* images are optional */ }
+  return JSON.stringify(data, null, 2);
+}
+
+async function writeBackup(quiet) {
+  const json = await backupJson();
+  const w = await backupHandle.createWritable();
+  await w.write(json);
+  await w.close();
+  state.settings.lastBackup = new Date().toISOString();
+  localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+  renderBackupStatus();
+  if (!quiet) toast(`Saved to ${backupHandle.name} ✓`);
+}
+
+/** Called after every save. Writes the backup file ~5 seconds after the last change. */
+function scheduleAutoBackup() {
+  if (!backupHandle || !backupAllowed) return;
+  clearTimeout(autoBackupTimer);
+  autoBackupTimer = setTimeout(() => writeBackup(true).catch(e => {
+    console.error('Auto-backup failed', e);
+    backupAllowed = false;
+    renderBackupStatus();
+  }), 5000);
+}
+
+async function chooseBackupFile() {
+  try {
+    backupHandle = await window.showSaveFilePicker({
+      suggestedName: 'dashboard-backup.json',
+      types: [{ description: 'Dashboard backup', accept: { 'application/json': ['.json'] } }]
+    });
+  } catch (e) {
+    if (e.name !== 'AbortError') { console.error(e); toast("Couldn't use that location. Downloading instead."); downloadBackup(); }
+    return false;
+  }
+  await idbPut('handles', 'backup', backupHandle).catch(() => {});
+  backupAllowed = true;
+  return true;
+}
+
+/** The Export button: one click saves to your backup file (choose it the first time). */
+async function exportData() {
+  if (!canPickFile) { downloadBackup(); return; }
+  try {
+    if (!backupHandle) { if (!(await chooseBackupFile())) return; }
+    else if (!backupAllowed) {
+      backupAllowed = (await backupHandle.requestPermission({ mode: 'readwrite' })) === 'granted';
+      if (!backupAllowed) { toast('Chrome needs permission to save the backup file.'); renderBackupStatus(); return; }
+    }
+    await writeBackup(false);
+  } catch (e) {
+    console.error(e);
+    toast('Saving to the backup file failed. Downloading instead.');
+    downloadBackup();
+  }
+}
+
+/** Old-style download (used when this Chrome can't save to a chosen file). */
+async function downloadBackup() {
+  try {
+    const blob = new Blob([await backupJson()], { type: 'application/json' });
+    const url = URL.createObjectURL(blob);
+    const a = h('a', { href: url, download: 'dashboard-backup.json' });
+    document.body.append(a);
+    a.click();
+    a.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 2000);
+    state.settings.lastBackup = new Date().toISOString();
+    saveNow();
+    renderBackupStatus();
+    toast('Backup downloaded ✓');
+  } catch (e) {
+    console.error(e);
+    toast('Export failed. See console for details.');
+  }
 }
 
 /* =====================================================================
@@ -3089,7 +3483,7 @@ function wireEvents() {
   });
 
   // Daily notes
-  $('#dailyNotes').addEventListener('input', e => { getDay(viewDate, true).notes = e.target.value; save(); });
+  // (Daily notes save themselves: see renderNotesEditor)
 
   // Meetings
   $('#editMeetingsBtn').addEventListener('click', () => openSettings(true));
@@ -3191,6 +3585,7 @@ function start() {
   renderAll();
   checkCarryOver();
   setInterval(tick, 1000);
+  loadBackupHandle();
 }
 
 start();
